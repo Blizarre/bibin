@@ -103,7 +103,7 @@ pub async fn get_qr(
     };
 
     let result = qrcode_generator::to_png_to_vec(
-        format!("{}/{}", config.prefix, &name),
+        format!("{}/{}", config.prefix, name),
         QrCodeEcc::Medium,
         1024,
     )
